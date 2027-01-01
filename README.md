@@ -8,3 +8,5 @@ Predicts home win, draw or away win from teams, date and pre-match odds.
 - Result: did not beat the bookmaker odds consensus on test seasons
 
 Learning project. Not betting advice.
+
+**Live demo:** https://football-result-predictor-demo.streamlit.app/
