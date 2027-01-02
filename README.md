@@ -10,3 +10,4 @@ Predicts home win, draw or away win from teams, date and pre-match odds.
 Learning project. Not betting advice.
 
 **Live demo:** https://football-result-predictor-demo.streamlit.app/
+**Notebook Link:** https://www.kaggle.com/code/subratpandaofficial/ml-classifier-football-match-prediction
